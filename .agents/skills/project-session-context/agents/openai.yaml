@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Session Context"
+  short_description: "Relevant context from this project's prior session archives"
+  default_prompt: "Extract relevant context from this project's prior session archives for the current prompt."

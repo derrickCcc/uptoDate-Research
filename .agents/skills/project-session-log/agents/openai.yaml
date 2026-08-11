@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Session Log"
+  short_description: "Chronological project conversation archive and research log"
+  default_prompt: "Rebuild this project's chronological session log from its visible archives."
