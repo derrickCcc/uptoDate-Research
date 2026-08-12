@@ -1,0 +1,18 @@
+{
+  "description": "当前项目每轮回复结束后确认会话归档",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .agents/skills/project-session-log/scripts/stop_session_archive_hook.py",
+            "async": false,
+            "timeoutSec": 60,
+            "statusMessage": "正在确认本轮会话是否已落盘"
+          }
+        ]
+      }
+    ]
+  }
+}

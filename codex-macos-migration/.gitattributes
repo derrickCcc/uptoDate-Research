@@ -1,0 +1,8 @@
+package/payload/** -text
+downloads/*.zip binary
+package/*.py text eol=lf
+package/*.toml text eol=lf
+package/*.md text eol=lf
+package/*.txt text eol=lf
+*.md text eol=lf
+*.sha256 text eol=lf
